@@ -21,6 +21,7 @@
     </dict>
   </array>
 
+  <key>PayloadScope</key><string>System</string>
   <key>PayloadType</key><string>Configuration</string>
   <key>PayloadVersion</key><integer>1</integer>
   <key>PayloadIdentifier</key><string>org.stayonsequoia.profile</string>
