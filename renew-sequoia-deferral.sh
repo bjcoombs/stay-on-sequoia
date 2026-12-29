@@ -14,7 +14,7 @@ INSTALL_DATE=$(profiles show -type configuration 2>/dev/null \
   | grep "installationDate" \
   | head -1 \
   | sed 's/.*: //' \
-  | cut -d' ' -f1)
+  | cut -d' ' -f1 || true)
 
 if [[ -z "$INSTALL_DATE" ]]; then
   NEEDS_RENEWAL=true
